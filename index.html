@@ -4,8 +4,8 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta name="site-origin" content="https://casapradina.es"/>
-<title>Listo el Pollo | Pollo asado en Palma — reserva en Ca Sa Pradina</title>
-<meta name="description" content="Listo el Pollo: pollo asado en Palma (Ca Sa Pradina). Combos, croquetas y alioli. Reserva por teléfono 871 931 319 — mar–dom 11:00–16:00. Se acaban cada día."/>
+<title>Listo el Pollo | Pollo asado y pollo al ast en Palma</title>
+<meta name="description" content="Listo el Pollo: pollo asado y pollo al ast en Palma (Ca Sa Pradina). Combos, croquetas y alioli. Reserva 871 931 319 — mar–dom 11:00–16:00. Se acaban cada día."/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
 <link rel="canonical" href="https://casapradina.es/"/>
 <link rel="alternate" hreflang="es" href="https://casapradina.es/"/>
@@ -19,13 +19,13 @@
 <meta property="og:locale:alternate" content="ca_ES"/>
 <meta property="og:locale:alternate" content="en_GB"/>
 <meta property="og:site_name" content="Listo el Pollo"/>
-<meta property="og:title" content="Listo el Pollo | Pollo asado en Palma — Ca Sa Pradina"/>
-<meta property="og:description" content="Listo el Pollo: pollo asado en Palma. Llama al 871 931 319 para reservar antes de que se acaben."/>
+<meta property="og:title" content="Listo el Pollo | Pollo asado y pollo al ast en Palma"/>
+<meta property="og:description" content="Pollo asado / pollo al ast en Palma (Ca Sa Pradina). Reserva 871 931 319 antes de que se acaben."/>
 <meta property="og:url" content="https://casapradina.es/"/>
 <meta property="og:image" content="https://casapradina.es/assets/hero-pollo.png"/>
 <meta name="twitter:card" content="summary_large_image"/>
-<meta name="twitter:title" content="Listo el Pollo | Pollo asado en Palma"/>
-<meta name="twitter:description" content="Listo el Pollo en Ca Sa Pradina. Reserva llamando al 871 931 319."/>
+<meta name="twitter:title" content="Listo el Pollo | Pollo asado y al ast en Palma"/>
+<meta name="twitter:description" content="Pollo asado y pollo al ast en Ca Sa Pradina. Reserva 871 931 319."/>
 <meta name="twitter:image" content="https://casapradina.es/assets/hero-pollo.png"/>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -150,11 +150,11 @@ tailwind.config = {
       "@id": "https://casapradina.es/#business",
       "name": "Listo el Pollo — Ca Sa Pradina",
       "alternateName": "Listo el Pollo",
-      "description": "Listo el Pollo: pollo asado tradicional para llevar en Palma (Ca Sa Pradina). Reserva por teléfono: se acaban.",
+      "description": "Listo el Pollo: pollo asado y pollo al ast tradicional para llevar en Palma (Ca Sa Pradina). Reserva por teléfono: se acaban.",
       "url": "https://casapradina.es/",
       "image": "https://casapradina.es/assets/hero-pollo.png",
       "telephone": "+34871931319",
-      "servesCuisine": "Pollo asado",
+      "servesCuisine": ["Pollo asado", "Pollo al ast"],
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Carrer Gral. Ricardo Ortega, 9",
@@ -180,6 +180,43 @@ tailwind.config = {
       "url": "https://casapradina.es/",
       "name": "Listo el Pollo",
       "publisher": {"@id": "https://casapradina.es/#business"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cómo reservo en Listo el Pollo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Llama al 871 931 319. Te reservamos el pollo asado (entero, medio o cuarto) y los combos. Se acaban cada día."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde está el pollo asado en Palma?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Carrer Gral. Ricardo Ortega, 9 (Llevant), 07006 Palma — Ca Sa Pradina. Martes a domingo 11:00–16:00."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hacéis pollo al ast / pollos asados para llevar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí: pollo asado (al ast) para llevar, con patatas caseras, croquetas y alioli. Reserva por teléfono antes de venir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es el teléfono de Listo el Pollo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "871 931 319. Es el mismo número para reservar pollo asado o pollo al ast en Ca Sa Pradina, Palma."
+          }
+        }
+      ]
     }
   ]
 }
@@ -251,7 +288,7 @@ ES
 </div>
 <h1 class="font-display-lg text-rustic-brown text-5xl md:text-7xl leading-tight drop-shadow-sm">Listo el Pollo:<br/><span class="text-primary">pollo asado</span> en Palma</h1>
 <p class="font-body-lg text-on-surface-variant max-w-xl mx-auto md:mx-0 font-medium">
-  En Ca Sa Pradina: pollo jugoso a la receta de la abuela, patatas caseras muy crujientes y croquetas. Para llevar. <strong class="text-rustic-brown">Se acaban cada día: llama al 871 931 319 y reserva el tuyo.</strong>
+  En Ca Sa Pradina: <strong class="text-rustic-brown">pollo asado</strong> y <strong class="text-rustic-brown">pollo al ast</strong> a la receta de la abuela, patatas caseras y croquetas. Para llevar. <strong class="text-rustic-brown">Se acaban cada día: llama al 871 931 319 y reserva el tuyo.</strong>
 </p>
 <div class="pt-4 flex flex-col sm:flex-row gap-4 justify-center md:justify-start items-center sm:items-stretch">
 <a class="bg-primary hover:bg-secondary text-on-primary font-headline-lg-mobile py-4 px-8 border-2 border-rustic-brown hover:translate-y-1 transition-all text-center shadow-[5px_5px_0_0_#38180c] tracking-wide" href="tel:+34871931319" data-cta="reserve" data-cta-location="hero">
@@ -293,6 +330,15 @@ ES
 </div>
 </div>
 </header>
+
+<section class="py-16 bg-surface-paper px-margin-mobile md:px-margin-desktop border-b-4 border-rustic-brown scroll-mt-20" id="pollo-asado" data-section="pollo-asado">
+<div class="max-w-max-width mx-auto max-w-3xl text-center space-y-6">
+<h2 class="font-display-lg text-primary uppercase inline-block border-b-4 border-secondary pb-2">Pollo asado y pollo al ast en Palma</h2>
+<p class="font-body-lg text-on-surface-variant font-medium">Listo el Pollo sirve <strong class="text-rustic-brown">pollo asado Palma</strong> al estilo tradicional (pollo al ast) para llevar: entero, medio o cuarto, con patatas caseras, croquetas y alioli. Sin pedido online — reserva por teléfono.</p>
+<p class="font-body-md text-on-surface-variant">Teléfono Listo el Pollo: <a class="text-primary font-bold" href="tel:+34871931319" data-cta="reserve" data-cta-location="pollo-asado">871 931 319</a> · Ca Sa Pradina, Carrer Gral. Ricardo Ortega 9, 07006 Palma.</p>
+<a class="inline-block bg-primary hover:bg-secondary text-on-primary font-anybody font-bold py-3 px-7 border-2 border-rustic-brown shadow-[4px_4px_0_0_#38180c]" href="#reservar">Ver FAQ y reservar</a>
+</div>
+</section>
 
 <section class="py-16 bg-surface-container-low px-margin-mobile md:px-margin-desktop border-b-4 border-rustic-brown">
 <div class="max-w-max-width mx-auto">
@@ -520,7 +566,14 @@ ES
 <span>¿Hacéis pollo al ast / pollos asados para llevar?</span>
 <span class="material-symbols-outlined text-primary" aria-hidden="true">expand_more</span>
 </summary>
-<p class="font-body-md text-on-surface-variant mt-4">Sí: pollo asado (al ast) para llevar, con patatas caseras, croquetas y alioli. Reserva por teléfono antes de venir.</p>
+<p class="font-body-md text-on-surface-variant mt-4">Sí: pollo asado (al ast) para llevar en Palma, con patatas caseras, croquetas y alioli. Reserva por teléfono antes de venir.</p>
+</details>
+<details class="bg-surface-paper border-4 border-rustic-brown p-6 shadow-[4px_4px_0_0_#38180c]">
+<summary class="font-headline-lg-mobile text-rustic-brown cursor-pointer list-none flex justify-between items-center gap-4">
+<span>¿Cuál es el teléfono de Listo el Pollo?</span>
+<span class="material-symbols-outlined text-primary" aria-hidden="true">expand_more</span>
+</summary>
+<p class="font-body-md text-on-surface-variant mt-4"><a class="text-primary font-bold" href="tel:+34871931319" data-cta="reserve" data-cta-location="faq-tel">871 931 319</a>. Mismo número para reservar pollo asado o pollo al ast en Ca Sa Pradina.</p>
 </details>
 </div>
 <div class="mt-10 text-center">
